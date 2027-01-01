@@ -2,13 +2,13 @@
 
 A curated[^curation_details] list of awesome resources on bioethics[^definition_bioethics].
 
-![](./assets/bioethics.png) [^image_attribution]
+![](./assets/bioethics.jpg) [^image_attribution]
 
 [^definition_bioethics]: (from Wikipedia, see citation at the bottom) **Bioethics** is the study of the ethical issues emerging from advances in [biology](https://en.wikipedia.org/wiki/Biology 'Biology'), [medicine](https://en.wikipedia.org/wiki/Medicine 'Medicine'), and [biotechnology](https://en.wikipedia.org/wiki/Biotechnology 'Biotechnology'). It encompasses [medical ethics](https://en.wikipedia.org/wiki/Medical_ethics 'Medical ethics'), [research ethics](https://en.wikipedia.org/wiki/Research_ethics 'Research ethics'), reproductive and genetic ethics, neuroethics, and public-health and environmental ethics. The field emerged in the 1960s–1970s in response to organ transplantation, life-sustaining technology, and human-subjects-research scandals, giving rise to frameworks such as the four principles — [autonomy](https://en.wikipedia.org/wiki/Autonomy 'Autonomy'), [beneficence](https://en.wikipedia.org/wiki/Beneficence_(ethics) 'Beneficence'), non-maleficence, and [justice](https://en.wikipedia.org/wiki/Justice 'Justice') — and reports like the Belmont Report. CITATION: Wikipedia contributors. "Bioethics." Wikipedia. Accessed June 17, 2026. <https://en.wikipedia.org/wiki/Bioethics>.
 
 [^curation_details]: This list follows specific scoping guidelines, with emphasis on the genomic, reproductive, and enhancement ethics most relevant to the surrounding awesome-* family (it is the family's shared ethics hub, not a general-ethics list). **Foundations** covers canonical principles and human-subjects codes. **Reproductive & Genetic Ethics** covers selection, enhancement, and procreative-choice debates. **Genome Editing & Enhancement Ethics** covers heritable-editing and enhancement governance. **Organizations & Centers** lists the institutes shaping the field. **Journals** covers leading venues. **Education & Resources** covers reference works and training. Heritable-editing detail lives in awesome-human-germline-editing; reproductive applications in awesome-reprogenetics.
 
-[^image_attribution]: Image via Wikimedia Commons (CC BY 3.0), credit: Londisland. Source: <https://commons.wikimedia.org/wiki/File:Scales_of_Justice_statue,_Middlesbrough,_Oct_2019.png>.
+[^image_attribution]: Image: [Brig. Gen. Telford Taylor addresses the Court during the Doctors' Trial](https://commons.wikimedia.org/wiki/File:Brig._Gen._Telford_Taylor_addresses_the_Court_during_the_Doctors%27_Trial.jpg), OMGUS Military Tribunal, 9 December 1946 (U.S. National Archives), via Wikimedia Commons, public domain. Cropped to a banner from the original. Image Description: the chief prosecutor opening the Nuremberg Doctors' Trial, whose judgment set out the Nuremberg Code, the founding statement of informed consent in research ethics.
 
 ## Contents
 
